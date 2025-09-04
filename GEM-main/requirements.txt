@@ -1,0 +1,6 @@
+#-e .
+#-e .[train]
+#flash-attn
+ftfy
+wfdb
+peft==0.10.0
